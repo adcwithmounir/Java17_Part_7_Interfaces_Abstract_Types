@@ -129,7 +129,7 @@ This repository is **Part 7** of a complete Java SE 17 course. Each part has its
 | 12 | [Java Module System (JPMS)](https://github.com/adcwithmounir/Java17_Part_12_Java_Module_System) | ✅ |
 | 13 | [Multithreading & Parallelism](https://github.com/adcwithmounir/Java17_Part_13_Multithreading_Parallelism) | ✅ |
 | 14 | [File & Stream Operations](https://github.com/adcwithmounir/Java17_Part_14_File_Stream_Operations) | ✅ |
-| 15 | Database Connectivity | 🔜 |
+| 15 | [Database Connectivity](https://github.com/adcwithmounir/Java17_Part_15_Database_Connectivity) | 🚧 |
 
 > ✅ Available · 🚧 In progress · 🔜 Coming soon
 
